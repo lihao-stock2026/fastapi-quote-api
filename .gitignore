@@ -1,0 +1,18 @@
+# 虚拟环境
+.venv/
+venv/
+
+# 数据库文件
+*.db
+
+# 日志
+logs/
+
+# 本地环境变量
+.env
+
+# IDE
+.vscode/
+.idea/
+__pycache__/
+*.pyc
