@@ -16,3 +16,4 @@ logs/
 .idea/
 __pycache__/
 *.pyc
+*.png
